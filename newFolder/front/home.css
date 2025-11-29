@@ -1,0 +1,13 @@
+.Hello{
+    width: 200px;
+    height: 400px;
+    background: linear-gradient(#fbd07c, #f7f779);
+    border-radius: 25px;
+}
+.line{
+    position: fixed;
+    width: 200px;
+    height: 20px;
+    background-color: #000;
+    margin-top: 50%;
+}
